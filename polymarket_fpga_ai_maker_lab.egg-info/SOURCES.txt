@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+hybrid_mm_lab/__init__.py
+hybrid_mm_lab/cli.py
+hybrid_mm_lab/ai/bandit_router.py
+hybrid_mm_lab/backtest/engine.py
+hybrid_mm_lab/fpga/verilator_harness.py
+hybrid_mm_lab/network/udp_replay.py
+hybrid_mm_lab/strategy/market_maker.py
+polymarket_fpga_ai_maker_lab.egg-info/PKG-INFO
+polymarket_fpga_ai_maker_lab.egg-info/SOURCES.txt
+polymarket_fpga_ai_maker_lab.egg-info/dependency_links.txt
+polymarket_fpga_ai_maker_lab.egg-info/requires.txt
+polymarket_fpga_ai_maker_lab.egg-info/top_level.txt
+tests/test_backtest.py
+tests/test_bandit.py
+tests/test_sv_harness.py
